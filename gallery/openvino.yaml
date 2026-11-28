@@ -1,0 +1,9 @@
+config_file: |
+    backend: transformers
+    context_size: 4096
+    known_usecases:
+        - embeddings
+    template:
+        use_tokenizer_template: false
+    type: OVModelForCausalLM
+name: openvino
