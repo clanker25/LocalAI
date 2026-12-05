@@ -1,0 +1,6 @@
+{
+  "name": "a tool that reads",
+  "config": {"addon": "notes", "tool": "search", "args": {"limit": 6}},
+  "in": {"query": "weekly"},
+  "out": {"result": {"hits": [{"title": "one"}]}}
+}
