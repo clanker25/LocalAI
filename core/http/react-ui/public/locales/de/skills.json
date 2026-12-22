@@ -1,0 +1,143 @@
+{
+  "title": "Fähigkeiten",
+  "subtitle": "Anweisungen, die alle deine Chats nutzen können, wenn eine Aufgabe passt. Agenten nutzen die, die du ihnen hinzufügst.",
+  "unavailable": {
+    "subtitle": "Fähigkeiten brauchen Dateien, und Dateien sind auf diesem Server ausgeschaltet."
+  },
+  "actions": {
+    "newSkill": "Neue Fähigkeit",
+    "createSkill": "Fähigkeit erstellen",
+    "edit": "Bearbeiten",
+    "delete": "Löschen",
+    "import": "Importieren",
+    "export": "Exportieren"
+  },
+  "search": {
+    "placeholder": "Fähigkeiten suchen...",
+    "label": "Skills durchsuchen"
+  },
+  "card": {
+    "noDescription": "Keine Beschreibung",
+    "readOnly": "Nur lesen",
+    "editTitle": "Fähigkeit bearbeiten",
+    "deleteTitle": "Fähigkeit löschen",
+    "invalid": "Übersprungen: kein gültiger Skill",
+    "invalidWhy": "Diese Fähigkeit wurde übersprungen: {{reason}}",
+    "shadowed": "Ausgeblendet durch einen {{layer}}-Skill",
+    "shadowedLong": "Ausgeblendet durch einen {{layer}}-Skill mit demselben Namen",
+    "providedBy": "Bereitgestellt von {{name}}",
+    "replacedBy": "Ersetzt durch {{name}}",
+    "notActive": "Nicht aktiv: der integrierte Skill wird verwendet",
+    "notActiveBy": "Nicht aktiv: {{name}} stellt ihn bereit",
+    "fallback": "Aktiv, weil der eigene Skill des Add-ons {{name}} aus ist oder nicht läuft",
+    "proposedBy": "Von {{name}} vorgeschlagen und von dir bestätigt. Nur dieser Agent nutzt es.",
+    "new": "Neu",
+    "newTitle": "Importiert und noch nicht benutzt",
+    "newLong": "Importiert und noch nicht benutzt. Lesen Sie den Inhalt, bevor Sie ihn einem Agenten geben. Die erste Nutzung in einem Chat entfernt diese Markierung.",
+    "exportTitle": "Diesen Skill als ZIP-Datei herunterladen"
+  },
+  "empty": {
+    "title": "Keine Fähigkeiten gefunden",
+    "text": "Erstellen oder importieren Sie eine Fähigkeit, um loszulegen.",
+    "stepWrite": "Schreiben Sie einen Skill: einen Namen, eine Zeile, die beschreibt, wann er verwendet wird, und die Anweisungen.",
+    "stepTry": "Prüfen Sie ihn in der Liste: Er zeigt, wer ihn verwendet und was er sagt.",
+    "stepAdd": "Fügen Sie ihn zu einem Agenten hinzu, wenn Sie ihn verwendet haben möchten."
+  },
+  "toasts": {
+    "loadFailed": "Laden der Fähigkeiten fehlgeschlagen",
+    "deleted": "Fähigkeit \"{{name}}\" gelöscht",
+    "deleteFailed": "Löschen der Fähigkeit fehlgeschlagen",
+    "exportFailed": "Export fehlgeschlagen: {{message}}"
+  },
+  "layers": {
+    "label": "Layer",
+    "personal": "Personal",
+    "shared": "Shared",
+    "builtin": "Integriert",
+    "folder": "Workspace",
+    "addon": "Add-on",
+    "agent": "Agent",
+    "project": "Projekt"
+  },
+  "pane": {
+    "loading": "Loading...",
+    "loadFailed": "Der Skill konnte nicht gelesen werden.",
+    "tokensExplain": "Ein Chat liest einen Skill nur, wenn eine Aufgabe zu seiner Beschreibung passt; bis dahin fügt er nichts bei. Etwa {{count}} Tokens beim Lesen (Schätzung).",
+    "back": "Alle Skills",
+    "pick": "Wählen Sie einen Skill aus, um zu sehen, was er sagt und wer ihn nutzt.",
+    "tabs": "Skill-Abschnitte",
+    "tab": {
+      "overview": "Übersicht",
+      "instructions": "Anweisungen"
+    },
+    "tokens": "Etwa {{count}} Tokens",
+    "tokensTitle": "Schätzung: Zeichen geteilt durch vier",
+    "noContent": "Dieser Skill hat keine Anweisungen.",
+    "startsWith": "Beginnt mit",
+    "showAll": "Alle Anweisungen anzeigen"
+  },
+  "edit": {
+    "back": "Zurück zu Skills",
+    "titleNew": "Neue Fähigkeit",
+    "titleEdit": "Bearbeiten: {{name}}",
+    "basic": "Grundlegende Angaben",
+    "content": "Content",
+    "layer": "Layer",
+    "layerHelp": "Persönlich ist nur für Sie. Geteilte wird von jedem Benutzer gelesen.",
+    "name": "Name (Kleinbuchstaben, nur Bindestriche)",
+    "nameLocked": "Name kann nach der Erstellung nicht geändert werden.",
+    "description": "Beschreibung (wann er verwendet wird)",
+    "descriptionHelp": "Ein Chat liest diese Zeile, um zu entscheiden, ob der Skill zur Aufgabe passt.",
+    "body": "Skill-Inhalt (Markdown)",
+    "cancel": "Cancel",
+    "save": "Änderungen speichern",
+    "create": "Skill erstellen",
+    "saving": "Saving...",
+    "created": "Skill erstellt",
+    "updated": "Skill aktualisiert",
+    "required": "Ein Name und eine Beschreibung sind erforderlich",
+    "saveFailed": "Speichern fehlgeschlagen",
+    "loadFailed": "Der Skill konnte nicht geladen werden",
+    "readOnly": "Diese Fähigkeit ist hier schreibgeschützt. Eine eingebaute Fähigkeit gehört zum Server, und eine Fähigkeit aus deinen Dateien änderst du unter Dateien.",
+    "counter": "{{count}} von {{max}}",
+    "nameInvalid": "Verwende Kleinbuchstaben, Ziffern und einzelne Bindestriche.",
+    "bodyHelp": "In Markdown geschrieben. Ein Chat liest sie, wenn eine Aufgabe zur Beschreibung passt."
+  },
+  "load": {
+    "title": "Ihre Skills konnten nicht geladen werden."
+  },
+  "import": {
+    "failedTitle": "Die Skills konnten nicht importiert werden",
+    "failed": "Der Import ist fehlgeschlagen.",
+    "dismiss": "Schließen",
+    "done_one": "{{count}} Skill importiert",
+    "done_other": "{{count}} Skills importiert",
+    "scriptsStored": "Skripte und andere Dateien werden unverändert gespeichert. Skripte werden nur gespeichert, der Import führt sie nie aus.",
+    "newNote": "Er ist als Neu markiert, bis ein Chat ihn benutzt."
+  },
+  "sort": {
+    "label": "Fähigkeiten sortieren",
+    "name": "Name, A bis Z",
+    "name-desc": "Name, Z bis A",
+    "used": "Am meisten genutzt",
+    "source": "Nach Quelle gruppieren"
+  },
+  "source": {
+    "label": "Fähigkeiten anzeigen aus",
+    "all": "Alle Quellen ({{count}})"
+  },
+  "list": {
+    "countAll_one": "{{count}} Fähigkeit",
+    "countAll_other": "{{count}} Fähigkeiten",
+    "countOf": "{{shown}} von {{total}} Fähigkeiten",
+    "menu": "Aktionen für {{name}}",
+    "label": "Fähigkeiten",
+    "none": "Kein Skill passt."
+  },
+  "filters": {
+    "label": "Anzeigen",
+    "all": "Alle",
+    "used": "Verwendet",
+    "unused": "Noch nicht verwendet"
+  }
+}

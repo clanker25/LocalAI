@@ -1,0 +1,143 @@
+{
+  "title": "Skill",
+  "subtitle": "Instruksi yang dapat dipakai semua obrolan Anda saat sebuah tugas cocok. Agen memakai yang Anda tambahkan ke mereka.",
+  "unavailable": {
+    "subtitle": "Skill memerlukan Berkas, dan Berkas dinonaktifkan di server ini."
+  },
+  "actions": {
+    "newSkill": "Skill baru",
+    "createSkill": "Buat skill",
+    "edit": "Edit",
+    "delete": "Hapus",
+    "import": "Impor",
+    "export": "Ekspor"
+  },
+  "search": {
+    "placeholder": "Cari skill...",
+    "label": "Cari skill"
+  },
+  "card": {
+    "noDescription": "Tidak ada deskripsi",
+    "readOnly": "Hanya baca",
+    "editTitle": "Sunting keterampilan",
+    "deleteTitle": "Hapus skill",
+    "invalid": "Dilewati: bukan skill yang valid",
+    "invalidWhy": "Skill ini dilewati: {{reason}}",
+    "shadowed": "Disembunyikan oleh skill {{layer}}",
+    "shadowedLong": "Disembunyikan oleh skill {{layer}} dengan nama yang sama",
+    "providedBy": "Disediakan oleh {{name}}",
+    "replacedBy": "Digantikan oleh {{name}}",
+    "notActive": "Tidak aktif: skill bawaan yang dipakai",
+    "notActiveBy": "Tidak aktif: disediakan oleh {{name}}",
+    "fallback": "Dipakai karena skill add-on {{name}} mati atau tidak berjalan",
+    "proposedBy": "Diusulkan oleh {{name}} dan dikonfirmasi oleh Anda. Hanya agen itu yang memakainya.",
+    "new": "Baru",
+    "newTitle": "Diimpor dan belum digunakan",
+    "newLong": "Diimpor dan belum digunakan. Baca isinya sebelum menambahkannya ke agen. Penggunaan pertama dalam obrolan menghapus tanda ini.",
+    "exportTitle": "Unduh skill ini sebagai berkas zip"
+  },
+  "empty": {
+    "title": "Tidak ada skill yang ditemukan",
+    "text": "Buat atau impor skill untuk memulai.",
+    "stepWrite": "Tulis skill: nama, baris yang menyatakan kapan digunakan, dan instruksinya.",
+    "stepTry": "Periksa di daftar: terlihat siapa yang menggunakannya dan isinya.",
+    "stepAdd": "Tambahkan ke agen saat ingin digunakan."
+  },
+  "toasts": {
+    "loadFailed": "Gagal memuat skill",
+    "deleted": "Skill \"{{name}}\" berhasil dihapus",
+    "deleteFailed": "Gagal menghapus skill",
+    "exportFailed": "Ekspor gagal: {{message}}"
+  },
+  "layers": {
+    "label": "Layer",
+    "personal": "Personal",
+    "shared": "Shared",
+    "builtin": "Bawaan",
+    "folder": "Workspace",
+    "addon": "Add-on",
+    "agent": "Agen",
+    "project": "Proyek"
+  },
+  "pane": {
+    "loading": "Loading...",
+    "loadFailed": "Skill tidak dapat dibaca.",
+    "tokensExplain": "Chat membaca skill hanya saat tugas cocok dengan deskripsinya, jadi tidak menambah apa pun sampai saat itu. Sekitar {{count}} token saat dibaca (estimasi).",
+    "back": "Semua skill",
+    "pick": "Pilih skill untuk melihat isinya dan siapa yang menggunakannya.",
+    "tabs": "Bagian skill",
+    "tab": {
+      "overview": "Ikhtisar",
+      "instructions": "Instruksi"
+    },
+    "tokens": "Sekitar {{count}} token",
+    "tokensTitle": "Perkiraan: jumlah karakter dibagi empat",
+    "noContent": "Skill ini tidak memiliki instruksi.",
+    "startsWith": "Dimulai dengan",
+    "showAll": "Tampilkan semua instruksi"
+  },
+  "edit": {
+    "back": "Kembali ke skill",
+    "titleNew": "Skill baru",
+    "titleEdit": "Edit: {{name}}",
+    "basic": "Informasi dasar",
+    "content": "Content",
+    "layer": "Layer",
+    "layerHelp": "Pribadi hanya milik Anda. Dibagi dibaca oleh semua pengguna.",
+    "name": "Nama (huruf kecil, hanya tanda hubung)",
+    "nameLocked": "Nama tidak dapat diubah setelah pembuatan.",
+    "description": "Deskripsi (kapan digunakan)",
+    "descriptionHelp": "Chat membaca baris ini untuk menentukan apakah skill cocok dengan tugasnya.",
+    "body": "Isi skill (markdown)",
+    "cancel": "Cancel",
+    "save": "Simpan perubahan",
+    "create": "Buat skill",
+    "saving": "Saving...",
+    "created": "Skill dibuat",
+    "updated": "Skill diperbarui",
+    "required": "Nama dan deskripsi diperlukan",
+    "saveFailed": "Gagal menyimpan",
+    "loadFailed": "Gagal memuat skill",
+    "readOnly": "Skill ini hanya-baca di sini. Skill bawaan disertakan dengan server, dan skill dari berkas Anda diubah di Berkas.",
+    "counter": "{{count}} dari {{max}}",
+    "nameInvalid": "Gunakan huruf kecil, angka, dan tanda hubung tunggal.",
+    "bodyHelp": "Ditulis dalam markdown. Obrolan membacanya saat tugas cocok dengan deskripsi."
+  },
+  "load": {
+    "title": "Keterampilan Anda tidak dapat dimuat."
+  },
+  "import": {
+    "failedTitle": "Skill tidak dapat diimpor",
+    "failed": "Impor gagal.",
+    "dismiss": "Tutup",
+    "done_one": "{{count}} skill diimpor",
+    "done_other": "{{count}} skill diimpor",
+    "scriptsStored": "Skrip dan berkas lain disimpan apa adanya. Skrip hanya disimpan, tidak pernah dijalankan oleh impor.",
+    "newNote": "Ditandai Baru sampai sebuah obrolan menggunakannya."
+  },
+  "sort": {
+    "label": "Urutkan skill",
+    "name": "Nama, A ke Z",
+    "name-desc": "Nama, Z ke A",
+    "used": "Paling banyak dipakai",
+    "source": "Kelompokkan menurut sumber"
+  },
+  "source": {
+    "label": "Tampilkan skill dari",
+    "all": "Semua sumber ({{count}})"
+  },
+  "list": {
+    "countAll_one": "{{count}} skill",
+    "countAll_other": "{{count}} skill",
+    "countOf": "{{shown}} dari {{total}} skill",
+    "menu": "Tindakan untuk {{name}}",
+    "label": "Skill",
+    "none": "Tidak ada skill yang cocok."
+  },
+  "filters": {
+    "label": "Tampilkan",
+    "all": "Semua",
+    "used": "Terpakai",
+    "unused": "Belum terpakai"
+  }
+}
